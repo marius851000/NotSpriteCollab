@@ -41374,6 +41374,7 @@
             "canon": false,
             "modreward": true,
             "name": "Shiny",
+            "past_work": [],
             "portrait_bounty": {},
             "portrait_complete": 0,
             "portrait_credit": {
@@ -41401,13 +41402,13 @@
             "sprite_pending": {},
             "sprite_recolor_link": "",
             "sprite_required": false,
-            "sprite_talk": {},
-            "past_work": []
+            "sprite_talk": {}
           }
         },
         "canon": false,
         "modreward": true,
         "name": "Alternate",
+        "past_work": [],
         "portrait_bounty": {},
         "portrait_complete": 1,
         "portrait_credit": {
@@ -41439,8 +41440,7 @@
         "sprite_pending": {},
         "sprite_recolor_link": "",
         "sprite_required": false,
-        "sprite_talk": {},
-        "past_work": []
+        "sprite_talk": {}
       }
     },
     "canon": true,
