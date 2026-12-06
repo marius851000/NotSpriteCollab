@@ -1,0 +1,1 @@
+The author did not grant any specific permission allowing the reuse of their work.

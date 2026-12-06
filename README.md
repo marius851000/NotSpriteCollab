@@ -30,8 +30,22 @@ Remember to check the license/ask the author before submitting a derivative !
 
 Be aware that I'll by default upload some finished sprites and portraits that weren't added by the author in NotSpriteCollab. If you want them remove, contact marius.
 
-*Also, I'll use also use this repository to put the weekly change in the newsletter*
+**Licensing**
 
+*this section is meant to succed to the "Author's right" section once put in place*
+
+Soon, a new licensing system will be put in place.
+
+Each contribution from an author on a sprite will have its own license. Specifying a license id will be required when that change is put into place when submitting changes.
+
+***Licenses***
+{{LICENSE}}
+
+***Unlicensed content***
+In case you want to submit a work based on the work of another author whom you do not have the rights (a Pikachu, from CHUNSOFT, for example), that is still permitted. Once the work is accepted, you need to tell an approver about that. They will use the ``addportraitcredit``/``addspritecredit`` command to add this person with the ``All-Rights-Reserved`` license.
+
+***Missing license***
+In case you want an extra license to be added in the list, contact @marius851000 with the license text. This need to be done directly via Git.
 
 **!add**
 
