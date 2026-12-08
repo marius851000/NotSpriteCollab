@@ -96372,7 +96372,7 @@
       "918857608591458364": 1579950915459489823
     },
     "sprite_bounty": {},
-    "sprite_complete": 0,
+    "sprite_complete": 1,
     "sprite_credit": {
       "primary": "<@!235162117785911297>",
       "secondary": [],
@@ -96394,7 +96394,7 @@
       "Charge": false,
       "Rotate": false
     },
-    "sprite_link": "",
+    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1579956374106939452/sprite-0759.zip?ex=6b19b889&is=6b186709&hm=3d489f7db947e30a59c97515cd546f12282ec30bea1402244933cc1393252d81&",
     "sprite_modified": "2026-12-08 20:22:15.941412",
     "sprite_pending": {},
     "sprite_recolor_link": "",
