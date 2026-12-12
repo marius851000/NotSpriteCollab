@@ -87158,9 +87158,11 @@
       "Sigh": false,
       "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1527416213536505946/portrait-0829.png?ex=6a5a94b3&is=6a594333&hm=ffcb2b6b10fcf8ca1d4da6bccbe87da6bf165418e198daac4b92bcde65719280&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1581261698592022589/portrait-0691.png?ex=6b1e7837&is=6b1d26b7&hm=1cb46081de0a8aeb61c35b46a59fa46567220517b9fef36670d3b28c598652f4&",
     "portrait_modified": "2026-07-16 20:46:42.930811",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1581261703562272818": 948263579805683752
+    },
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
