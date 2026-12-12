@@ -96270,6 +96270,7 @@
             "canon": true,
             "modreward": false,
             "name": "Shiny",
+            "past_work": [],
             "portrait_bounty": {},
             "portrait_complete": 0,
             "portrait_credit": {
@@ -96297,13 +96298,13 @@
             "sprite_pending": {},
             "sprite_recolor_link": "",
             "sprite_required": true,
-            "sprite_talk": {},
-            "past_work": []
+            "sprite_talk": {}
           }
         },
         "canon": true,
         "modreward": false,
         "name": "",
+        "past_work": [],
         "portrait_bounty": {},
         "portrait_complete": 0,
         "portrait_credit": {
@@ -96331,13 +96332,13 @@
         "sprite_pending": {},
         "sprite_recolor_link": "",
         "sprite_required": false,
-        "sprite_talk": {},
-        "past_work": []
+        "sprite_talk": {}
       }
     },
     "canon": true,
     "modreward": false,
     "name": "Hartalis",
+    "past_work": [],
     "portrait_bounty": {},
     "portrait_complete": 2,
     "portrait_credit": {
@@ -96363,8 +96364,8 @@
       "Sigh": false,
       "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1579956298341023844/portrait-0759.png?ex=6b19b877&is=6b1866f7&hm=11e621d57a016196d3c9af188e52a98251f10799885134aa660a84af881c851e&",
-    "portrait_modified": "2026-12-08 20:22:15.177636",
+    "portrait_link": "",
+    "portrait_modified": "2026-12-09 19:07:33",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
@@ -96394,14 +96395,13 @@
       "Charge": false,
       "Rotate": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1579956374106939452/sprite-0759.zip?ex=6b19b889&is=6b186709&hm=3d489f7db947e30a59c97515cd546f12282ec30bea1402244933cc1393252d81&",
-    "sprite_modified": "2026-12-08 20:22:15.941412",
+    "sprite_link": "",
+    "sprite_modified": "2026-12-09 19:07:35",
     "sprite_pending": {},
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
       "918857608591458364": 1579950911092953219
-    },
-    "past_work": []
+    }
   }
 }
