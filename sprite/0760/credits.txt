@@ -1,0 +1,1 @@
+2026-12-14 22:11:40.912677	<@!235162117785911297>	CUR	Unspecified	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Emit,RearUp,Swing,Double,Rotate,Hop,Special0
