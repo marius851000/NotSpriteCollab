@@ -1,1 +1,2 @@
 2026-07-16 20:46:42.822893	<@!235162117785911297>	CUR	Unspecified	Normal,Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
+2026-12-14 21:53:07.867836	<@!235162117785911297>	CUR	Unspecified	Normal,Sad,Joyous,Special1,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined,Special0
