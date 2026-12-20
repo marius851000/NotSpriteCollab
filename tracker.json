@@ -86349,10 +86349,14 @@
     "portrait_files": {},
     "portrait_link": "",
     "portrait_modified": "",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1584335991832059944": 948263579805683752
+    },
     "portrait_recolor_link": "",
     "portrait_required": true,
-    "portrait_talk": {},
+    "portrait_talk": {
+      "918857608591458364": 1584335984751812609
+    },
     "sprite_bounty": {},
     "sprite_complete": 1,
     "sprite_credit": {
@@ -86375,7 +86379,9 @@
     },
     "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1535764071398244393/sprite-0686.zip?ex=6a78f33f&is=6a77a1bf&hm=303f6b01b1f12dc88c598ab4f577b4d3a512ba0b5638d559ebf583badb5b97af&",
     "sprite_modified": "2026-08-08 21:38:07.117984",
-    "sprite_pending": {},
+    "sprite_pending": {
+      "1584335981832708236": 948263579805683752
+    },
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
