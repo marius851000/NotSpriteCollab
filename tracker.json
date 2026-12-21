@@ -86340,18 +86340,19 @@
     "name": "Selyne",
     "past_work": [],
     "portrait_bounty": {},
-    "portrait_complete": 0,
+    "portrait_complete": 1,
     "portrait_credit": {
-      "primary": "",
+      "primary": "<@!235162117785911297>",
       "secondary": [],
-      "total": 0
+      "total": 1
     },
-    "portrait_files": {},
-    "portrait_link": "",
-    "portrait_modified": "",
-    "portrait_pending": {
-      "1584335991832059944": 948263579805683752
+    "portrait_files": {
+      "Normal": false,
+      "Normal^": false
     },
+    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1584366678551302228/portrait-0686.png?ex=6b29c3f4&is=6b287274&hm=35f06200246c1bd27fd2df23310480a51c73c1804963273370073818ca3ffb02&",
+    "portrait_modified": "2026-12-21 00:27:31.911194",
+    "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
