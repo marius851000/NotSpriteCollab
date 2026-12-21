@@ -86376,13 +86376,14 @@
       "Double": false,
       "Hop": false,
       "Charge": false,
-      "Rotate": false
+      "Rotate": false,
+      "Punch": false,
+      "SpAttack": false,
+      "Emit": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1535764071398244393/sprite-0686.zip?ex=6a78f33f&is=6a77a1bf&hm=303f6b01b1f12dc88c598ab4f577b4d3a512ba0b5638d559ebf583badb5b97af&",
-    "sprite_modified": "2026-08-08 21:38:07.117984",
-    "sprite_pending": {
-      "1584335981832708236": 948263579805683752
-    },
+    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1584366710264176760/sprite-0686.zip?ex=6b29c3fb&is=6b28727b&hm=1c58d84d9f5b10617a2bdc9da2e367fc6680288243d9a2deec423d70e564fe49&",
+    "sprite_modified": "2026-12-21 00:27:39.137235",
+    "sprite_pending": {},
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
