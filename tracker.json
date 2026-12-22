@@ -95600,11 +95600,9 @@
       "Laying": false,
       "Head": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1568281086990225499/sprite-0753.zip?ex=6aef3f14&is=6aeded94&hm=39ffb13ad222463b96cb47fd1d20ca632fd34a8f0c020da7b0f88e4b95b34571&",
-    "sprite_modified": "2026-11-06 15:09:07.526025",
-    "sprite_pending": {
-      "1584859471459651594": 948263579805683752
-    },
+    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1584886668832284823/sprite-0753.zip?ex=6b2ba83b&is=6b2a56bb&hm=c59d57a2e259a8f8c0f9c03a01af127cdf30d058514868542c5fdfc1dcaba8b8&",
+    "sprite_modified": "2026-12-22 10:53:46.572175",
+    "sprite_pending": {},
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
