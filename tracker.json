@@ -91240,11 +91240,9 @@
       "SpAttack": false,
       "RearUp": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1575895660148953270/sprite-0720.zip?ex=6b0af2b4&is=6b09a134&hm=e2e122b8216fd06ecabac9ae9ac0c6d0ddfda132c58f298cd80e1ab890a89dfb&",
-    "sprite_modified": "2026-11-27 15:26:42.565329",
-    "sprite_pending": {
-      "1584859333471109233": 948263579805683752
-    },
+    "sprite_link": "https://cdn.discordapp.com/attachments/899668565077139486/1584886531984724009/sprite-0720.zip?ex=6b2ba81a&is=6b2a569a&hm=ae0c17692edf7178f03c03390b5b882e14123489edda049b44c2b03c2e4b6792&",
+    "sprite_modified": "2026-12-22 10:53:14.394377",
+    "sprite_pending": {},
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
