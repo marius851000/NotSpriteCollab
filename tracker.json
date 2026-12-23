@@ -96778,19 +96778,23 @@
     "modreward": false,
     "name": "Bubbuoy",
     "portrait_bounty": {},
-    "portrait_complete": 0,
+    "portrait_complete": 1,
     "portrait_credit": {
-      "primary": "",
+      "primary": "<@!330751862590406656>",
       "secondary": [],
-      "total": 0
+      "total": 1
     },
-    "portrait_files": {},
-    "portrait_link": "",
-    "portrait_modified": "",
+    "portrait_files": {
+      "Normal": false
+    },
+    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1585143561308078135/portrait-0762.png?ex=6b2c977b&is=6b2b45fb&hm=8356a51fe773dad4bc060d6b597b099dc1f808e36d7c694f5bdad7a0e15570a0&",
+    "portrait_modified": "2026-12-23 03:54:35.177114",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
-    "portrait_talk": {},
+    "portrait_talk": {
+      "918857608591458364": 1585143528529334463
+    },
     "sprite_bounty": {},
     "sprite_complete": 0,
     "sprite_credit": {
