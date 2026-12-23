@@ -1051,6 +1051,7 @@ Charry	Discord:<@!235162117785911297>	Contact:<@235162117785911297>
 		Hartalis: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,SpAttack,RearUp,Swing,Double,Rotate,Hop
 		Depresso: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Emit,RearUp,Swing,Double,Rotate,Hop,Special0
 		Flopie: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Swing,Double,Rotate,Hop,Hover
+		Lifmunk: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Twirl,Swing,Double,Rotate,Hop,QuickStrike
 
 jeltemreal	Discord:<@!1058057407592407081>	Contact:youtube.com/@jeltemreal
 	Portrait:
