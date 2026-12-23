@@ -96889,19 +96889,26 @@
     "modreward": false,
     "name": "Lifmunk",
     "portrait_bounty": {},
-    "portrait_complete": 0,
+    "portrait_complete": 1,
     "portrait_credit": {
-      "primary": "",
+      "primary": "<@!235162117785911297>",
       "secondary": [],
-      "total": 0
+      "total": 1
     },
-    "portrait_files": {},
-    "portrait_link": "",
-    "portrait_modified": "",
+    "portrait_files": {
+      "Normal": false,
+      "Happy": false,
+      "Pain": false,
+      "Angry": false
+    },
+    "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1585401173329051658/portrait-0763.png?ex=6b2d8767&is=6b2c35e7&hm=aa7a771458ed185c4981e2edfc38db1a126489feb3187c0f4b5c065fa6e10bb3&",
+    "portrait_modified": "2026-12-23 20:58:14.629930",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
-    "portrait_talk": {},
+    "portrait_talk": {
+      "918857608591458364": 1585400670717214721
+    },
     "sprite_bounty": {},
     "sprite_complete": 1,
     "sprite_credit": {
