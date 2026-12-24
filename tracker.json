@@ -96071,8 +96071,10 @@
             "portrait_complete": 2,
             "portrait_credit": {
               "primary": "<@!544245909639397378>",
-              "secondary": [],
-              "total": 1
+              "secondary": [
+                "EEVEESANTA"
+              ],
+              "total": 2
             },
             "portrait_files": {
               "Normal": false,
@@ -96093,7 +96095,7 @@
               "Stunned": false
             },
             "portrait_link": "https://cdn.discordapp.com/attachments/899668565077139486/1585520606777053205/portrait-0757-0000-0001.png?ex=6b2df6a2&is=6b2ca522&hm=9e2af7156045680ead1d48472beb6112c170b29796468cdf92207921c3e27d04&",
-            "portrait_modified": "2026-12-24 04:52:49.600769",
+            "portrait_modified": "2026-12-24 04:53:13.713497",
             "portrait_pending": {},
             "portrait_recolor_link": "",
             "portrait_required": true,
