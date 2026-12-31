@@ -15,41 +15,48 @@ NotSpriteCollab is an instance of SpriteBot, maintained by <@!311408582128173056
 
 You can upload sprites and portraits that does not fit into SpriteCollab here. Most notably, non-official pokémon and non-pokémon are accepted, with little regard to quality. You are still prohibited of publishing sexually explicit image here.
 
-There still are a moderation phase, but I should not reject sprites/portraits except for blatant issue (I'm not a critique).
+There still is an a priori submission queue that need approver’s approval, just like in SpriteCollab.
 
 
-**Author's right**
+**Author's right, copyright and licensing**
 
-Unlike in SpriteCollab, there are no special right to grant when uploading a sprite here, except the basic right to copy it to make it avalaible inside NotSpriteCollab (that is, it'll be avalaible to user with ``!portrait`` or ``!sprite``, or via GitHub, on which a copy of sprites and portraits are hosted and publicly accessible).
+Unlike in SpriteCollab, there are no special right to grant when uploading a sprite here, except the basic right to copy it to make it avalaible inside NotSpriteCollab (that is, it'll be avalaible to user with the ``portrait`` or ``sprite`` command, the preview site, or via GitHub, on which a copy of sprites and portraits are hosted and publicly accessible).
 
-You are still encouraged to put your work under a license that allow reuse. You can make your own license, or use an existing license, like a creative commons license (https://creativecommons.org/share-your-work/). To allow any use as long as you are credited, use the CC-BY license.
+You are still encouraged to put your work under a license that allow reuse. The list of existing license is displayed lower on this page, but you may also request your own license to be added.
 
-If the author added a license for their work, it'll be displayed on https://hacknews.pmdcollab.org/page:notspritecollab_credit . If you are an author, indicate the license in #notspritecollab-discussion before submitting your work, and I'll update the page.
+Remember to check the license/ask the author before submitting a derivative!
 
-Remember to check the license/ask the author before submitting a derivative !
+**How to specify a license**
 
-Be aware that I'll by default upload some finished sprites and portraits that weren't added by the author in NotSpriteCollab. If you want them remove, contact marius.
+A new system license has been put in place in NotSpriteCollab.
 
-**Licensing**
+Each contribution from an author on a sprite or portrait will have its own license. Specifying a license ID when submitting is now required.
 
-*this section is meant to succed to the "Author's right" section once put in place*
+When **uploading** and image, add the ``--license <license ID>`` as part of the message (in the message with which you upload your sprite). If you are not the author of the sprite/portrait, you can also use ``--author <author id/discord handle>``.
 
-Soon, a new licensing system will be put in place.
-
-Each contribution from an author on a sprite will have its own license. Specifying a license id will be required when that change is put into place when submitting changes.
+Afterward, you can use the ``addportraitcredit``/``addspritecredit`` to add crediting to a specific person/entity. You can use ``changeportraitlicense``/``changespritelicense`` to change the license you used in an already uploaded work. Most changes require approvers permission, but you can change license of your work if you are the unique author of it.
 
 ***Licenses***
+
+In case you do not have all the rights/permission on your work, upload your change only if you did significant change, and make sure to credit the original author with the ``ARR`` license. This also apply to the character look.
+
 {{LICENSE}}
 
-***Unlicensed content***
-In case you want to submit a work based on the work of another author whom you do not have the rights (a Pikachu, from CHUNSOFT, for example), that is still permitted. Once the work is accepted, you need to tell an approver about that. They will use the ``addportraitcredit``/``addspritecredit`` command to add this person with the ``All-Rights-Reserved`` license.
+****license guide****
 
-***Missing license***
-In case you want an extra license to be added in the list, contact @marius851000 with the license text. This need to be done directly via Git.
+Remember that, if you’d like to use a license not in the list above, you can request its addition to Marius.
+
+All Creative Common (CC) have in common that they are supposed to be irrevocable, that (except for CC-0, not included here) require crediting and specifying the license of the used work, and that they allow the original author to request that the work not be credited to them (made anonymous), which users will have to respect to the best of their ability.
+
+* ``CC-BY-NC_4`` is a license that allow all non-commercial use, as long as credit is given. It is the license currently in use on SpriteCollab.
+* ``CC-BY_4`` is a permissive license. It allow all use (commercial or not), as long as credit is given.
+* ``ARR-Permitted`` (All Rights Reserved) does not specify a license. Any prospective users will have to ask you for permission.
+* ``ARR`` (All Rights Reserved) is not actually a license. It is to be used if works are uploaded here without the author’s consent or permission from a license.
+* 
 
 **!add**
 
-This version of SpriteBot permit anyone to a new creature entry. You can use the `!help add` command to see how to use it.
+This version of SpriteBot permit anyone to a new creature entry. You can use the `help add` command to see how to use it.
 
 
 **Other**
@@ -62,10 +69,10 @@ Server picture also by DevilDman. mail icon by rg1024, public domain.
 
 **Quick "how to add a portrait/sprite guide"**
 
-*I won't speak about the specific of making the sprites or portraits, just how to upload them. Emmuffin made a guide on how to make sprites, and making portrait is very simple*
+*I won't speak about the specific of making the sprites or portraits, just how to upload them. Emmuffin made a guide on how to make sprites, and making portrait is very simple from a technical perspective*
 
-1. check if the pokémon already exist. You can take a look at the list in #nospritecollab-info
-2. If it doesn't exist, use the command ``!add <pokemon name>``. The pokemon name shouldn't have space in the name. For example, you could use ``!add Feraligtr_pirate``
-3. You can then use ``!portrait <pokemon name>`` or ``!sprite <pokemon name>``. You can change the template or existing sprite/portraits, or just rename your existing sprite/portraits to the name of the template file.
-4. If you are the original author register yourself with the ``!register`` command (``!help register`` for info)
-5. Upload the file in the #notspritecollab-submit channel. If you aren't the author, use the ``--author @author`` if the user is on Discord. Otherwise, message me (<@!311408582128173056>). If there are additional author, also message me (or ping me in the #notspritecollab-discussion channel)
+1. check if the pokémon already exist. You can take a look at the list in #notspritecollab-info
+2. If it doesn't exist, use the command ``add <pokemon name>``. The pokemon name shouldn't have space in the name. For example, you could use ``add Feraligtr_pirate``
+3. You can then use ``portrait <pokemon name>`` or ``sprite <pokemon name>``. You can change the template or existing sprite/portraits, or just rename your existing sprite/portraits to the name of the template file.
+4. If you are the original author register yourself with the ``register`` command if not done previously (``help register`` for info)
+5. Upload the file in the #notspritecollab-submit channel. If you aren't the author, use the ``--author @author`` if the user is on Discord. Otherwise, mention it in #notspritecollab-discussion. If there are additional author, also mention it.
